@@ -1,0 +1,15 @@
+C:\Users\khoal\source\repos\DoAn\DoAn\bin\Debug\QuanLyThuoc.mdf
+C:\Users\khoal\source\repos\DoAn\DoAn\bin\Debug\QuanLyThuoc_log.ldf
+C:\Users\khoal\source\repos\DoAn\DoAn\bin\Debug\DoAn.exe.config
+C:\Users\khoal\source\repos\DoAn\DoAn\bin\Debug\DoAn.exe
+C:\Users\khoal\source\repos\DoAn\DoAn\bin\Debug\DoAn.pdb
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.csproj.AssemblyReference.cache
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.frm_DN.resources
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.Properties.Resources.resources
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.csproj.GenerateResource.cache
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.csproj.CoreCompileInputs.cache
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.exe
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.pdb
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.frm_QLT.resources
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.frm_QLTK.resources
+C:\Users\khoal\source\repos\DoAn\DoAn\obj\Debug\DoAn.frm_BanThuoc.resources
